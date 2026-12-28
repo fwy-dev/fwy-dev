@@ -1,9 +1,8 @@
-![Hi, I'm fwy.](https://readme-typing-svg.demolab.com?font=Cascadia+Code&weight=700&size=18&duration=3000&pause=1000&color=CD9148&background=00000000&center=false&width=420&height=45&lines=Hi%2C+I%27m+fwy.;Backend+%C2%B7+Frontend+%C2%B7+AI)
+![Hi, I'm fwy.](https://readme-typing-svg.demolab.com?font=Cascadia+Code&weight=700&size=18&duration=1&pause=1000&repeat=false&color=CD9148&background=00000000&center=false&width=420&height=45&lines=Hi%2C+I%27m+fwy.)
 
 - **education**: Electronic Information at Harbin Engineering University (HEU, 2025–2028)
 - **focus**: Backend Development · Frontend Engineering · Artificial Intelligence
 - **exploring**: Full-stack systems and AI-powered applications
-- **status**: Open to interesting projects, tech discussions, and collaboration
 
 <br>
 
